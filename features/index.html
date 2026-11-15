@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -78,13 +79,26 @@
         <!-- Blink -->
         <div class="feature-card p-5">
           <div class="flex items-center mb-2">
-            <i data-feather="shuffle" class="text-[#4682B4] mr-3"></i>
-            <h3 class="text-lg font-semibold text-white">Blink (Fake Lag) [BETA]</h3>
+            <i data-feather="zap" class="text-[#4682B4] mr-3"></i>
+            <h3 class="text-lg font-semibold text-white">Blink [BETA]</h3>
           </div>
           <p class="text-gray-300 text-sm">
-            Temporarily stops movement packets from being sent to the server while allowing
-            free movement on the client. When disabled, all queued packets are sent at once,
-            causing the server to process them instantly and teleport the player.
+            Temporarily suspends outgoing movement updates, allowing the player
+            to move locally while their position remains unchanged on the server.
+            Disabling Blink releases the stored movement updates.
+          </p>
+        </div>
+
+        <!-- Fake Lag -->
+        <div class="feature-card p-5">
+          <div class="flex items-center mb-2">
+            <i data-feather="activity" class="text-[#4682B4] mr-3"></i>
+            <h3 class="text-lg font-semibold text-white">Fake Lag [BETA]</h3>
+          </div>
+          <p class="text-gray-300 text-sm">
+            Simulates network latency by temporarily delaying outgoing packets.
+            This creates intermittent server-side position updates and can
+            affect how other players see your movement.
           </p>
         </div>
 
@@ -97,6 +111,19 @@
           <p class="text-gray-300 text-sm">
             Highlights players through blocks and obstacles, providing constant awareness
             of nearby entities and player positions.
+          </p>
+        </div>
+
+        <!-- Chams -->
+        <div class="feature-card p-5">
+          <div class="flex items-center mb-2">
+            <i data-feather="layers" class="text-[#4682B4] mr-3"></i>
+            <h3 class="text-lg font-semibold text-white">Chams</h3>
+          </div>
+          <p class="text-gray-300 text-sm">
+            Renders player models through walls and other solid objects using
+            customizable colors, making it easier to distinguish and track
+            entities regardless of visibility.
           </p>
         </div>
 
@@ -148,7 +175,6 @@
           </p>
         </div>
 
-
         <!-- Aim Assist -->
         <div class="feature-card p-5">
           <div class="flex items-center mb-2">
@@ -156,7 +182,9 @@
             <h3 class="text-lg font-semibold text-white">Aim Assist</h3>
           </div>
           <p class="text-gray-300 text-sm">
-            Subtly adjusts aim toward nearby targets to improve tracking and accuracy during combat. Designed to feel smooth and natural without harsh snapping, helping maintain better consistency in fights.
+            Subtly adjusts aim toward nearby targets to improve tracking and accuracy
+            during combat. Designed to feel smooth and natural without harsh snapping,
+            helping maintain better consistency in fights.
           </p>
         </div>
 
@@ -173,7 +201,6 @@
           </p>
         </div>
 
-
         <!-- BlockHit -->
         <div class="feature-card p-5">
           <div class="flex items-center mb-2">
@@ -187,7 +214,6 @@
             knockback during PvP fights.
           </p>
         </div>
-
 
         <!-- Lightweight -->
         <div class="feature-card p-5">
